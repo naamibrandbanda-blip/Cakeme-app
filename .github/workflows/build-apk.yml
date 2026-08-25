@@ -1,4 +1,4 @@
-name: Build CakeMe APK
+ Build CakeMe APK
 
 on:
   workflow_dispatch:
