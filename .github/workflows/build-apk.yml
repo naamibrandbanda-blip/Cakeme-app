@@ -1,4 +1,4 @@
- Build CakeMe APK
+name:  Build CakeMe APK
 
 on:
   workflow_dispatch:
